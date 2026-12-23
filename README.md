@@ -1,3 +1,6 @@
+> [!NOTE]
+> This repository currently hosts our initial v1 prototype. A refined implementation reproducing our updated multi-domain benchmark results will be released soon.
+
 # How to Run
 
 Use a machine with an NVIDIA GPU and a working CUDA environment.
