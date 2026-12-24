@@ -1,5 +1,5 @@
 > [!NOTE]
-> This repository currently hosts our initial v1 prototype. A refined implementation reproducing our updated multi-domain benchmark results will be released soon.
+> This repository currently hosts our initial v1 prototype. A refined implementation with our expanded multi-domain benchmarks and profiling results will be released soon.
 
 # How to Run
 
